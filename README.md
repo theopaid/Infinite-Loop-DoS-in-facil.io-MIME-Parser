@@ -1,5 +1,7 @@
 # Security Advisory: Infinite Loop DoS in facil.io MIME Parser (Partial Boundary)
 
+**Assigned CVE ID**: CVE-2026-66730
+
 **Product:** facil.io  
 **Affected versions:** facil.io >= 0.6.0 (all 0.6.x, all 0.7.x, master); introduced alongside the MIME parser in 0.6.0  
 **Component:** `lib/facil/http/http.c`, `lib/facil/http/parsers/http_mime_parser.h`  
